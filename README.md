@@ -10,3 +10,5 @@ learning Python programming.
 
 ## Language
 Python
+## My Goal
+I want to become a Python programmer.
