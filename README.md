@@ -1,5 +1,5 @@
 # python-learning
-my first python practice projects :)
+my first python practice projects 
 # Cafe Game Manager
 
 My first Python project.
